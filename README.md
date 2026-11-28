@@ -1,70 +1,46 @@
-# Internship Portal Backend
+# internship-portal-backend
 
-A Node.js Express backend server for the internship portal application.
+Backend server for internship portal
+
+## What it does
+
+This repository contains the source code for internship-portal-backend. The details below are taken from the files in this repo.
 
 ## Features
 
-- RESTful API endpoints for internships
-- Contact form handling
-- File-based data storage
-- Input validation
-- Error handling
-- CORS support
+- Sections on the page include: Welcome to CertificateWallah, Latest Opportunities, Why Choose CertificateWallah?
+- A backend service lives in `backend/`
 
-## API Endpoints
+## Tech stack
 
-### Internships
+- cors
+- Express
+- nodemailer
+- nodemon
 
-- `GET /api/internships` - Get all internships
-- `GET /api/internships/:id` - Get internship by ID
-- `POST /api/internships` - Create new internship
+## How to run
 
-### Contact
-
-- `POST /api/contact` - Submit contact form
-
-## Setup
-
-1. Install dependencies:
 ```bash
 npm install
-```
-
-2. Start the development server:
-```bash
 npm run dev
 ```
 
-The server will start on port 3000 by default. You can change this by setting the `PORT` environment variable.
+## Project structure
 
-## Data Storage
+- `README.md`
+- `about.html`
+- `backend/`
+- `contact.html`
+- `css/`
+- `data/`
+- `index.html`
+- `internship-details.html`
+- `internships.html`
+- `js/`
+- `package.json`
+- `post-internship.html`
+- `server.js`
 
-Internships are stored in `data/internships.json`. The file is automatically created if it doesn't exist.
+## Author
 
-## Contact Form Email (Optional)
-
-To enable email notifications for contact form submissions:
-
-1. Set environment variables:
-```bash
-EMAIL_USER=your-email@gmail.com
-EMAIL_PASS=your-app-specific-password
-```
-
-2. Uncomment the email sending code in `server.js`
-
-Note: For Gmail, you'll need to use an App Password. See [Google's documentation](https://support.google.com/accounts/answer/185833) for details.
-
-## Development
-
-The server uses nodemon for automatic reloading during development. Any changes to the server code will trigger a restart.
-
-## Error Handling
-
-The server includes comprehensive error handling:
-- Input validation
-- File system errors
-- API errors
-- Global error handler
-
-All errors are logged to the console and appropriate error responses are sent to the client. 
+Shashank Gupta — GitHub: https://github.com/ApnaShashank · Portfolio: https://shashankqoder.vercel.app
